@@ -1,0 +1,25 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# API 키. 절대 커밋하지 않는다 (2026-09-10)
+.env
+.env.*
+!.env.example
+
+# 하위 모듈 빌드 산출물과 실행 기록
+build/
+__pycache__/
+runs/
