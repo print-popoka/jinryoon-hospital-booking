@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 2026-09-25 인계 v3 7절: 세션 초기화용 Application 선언만 더한다. 여덟 Activity·exported·권한·런처는 그대로 -->
+    <application
+        android:name=".ResearchApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_r2_brand"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_r2_brand"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HospitalBooking">
+
+        <!-- S1 -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- S2 -->
+        <activity android:name=".HospitalListActivity" android:exported="false" android:label="@string/s2_title" />
+        <!-- S3 -->
+        <activity android:name=".DateSelectActivity" android:exported="false" android:label="@string/s3_title" />
+        <!-- S4 -->
+        <activity android:name=".TimeSelectActivity" android:exported="false" android:label="@string/s4_title" />
+        <!-- S5 -->
+        <activity android:name=".SymptomInputActivity" android:exported="false" android:label="@string/s5_title" android:windowSoftInputMode="adjustResize" />
+        <!-- S6 -->
+        <activity android:name=".ConfirmActivity" android:exported="false" android:label="@string/s6_title" />
+        <!-- S7 -->
+        <activity android:name=".MyReservationsActivity" android:exported="false" android:label="@string/s7_title" />
+        <!-- S8 -->
+        <activity android:name=".ReservationDetailActivity" android:exported="false" android:label="@string/s8_title" />
+        <activity android:name=".HospitalDetailActivity" android:exported="false" />
+        <activity android:name=".DoctorProfileActivity" android:exported="false" />
+        <activity android:name=".VisitItemActivity" android:exported="false" />
+        <activity android:name=".PatientSelectActivity" android:exported="false" />
+        <activity android:name=".BookingCompleteActivity" android:exported="false" />
+        <activity android:name=".SearchActivity" android:exported="false" />
+        <activity android:name=".VisitHistoryActivity" android:exported="false" />
+<activity android:name=".MyPageActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+<activity android:name=".LoginActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+<activity android:name=".TermsActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+<activity android:name=".SignupActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+<activity android:name=".PhoneVerificationActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+<activity android:name=".SignupCompleteActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+<activity android:name=".PasswordRecoveryActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+<activity android:name=".ProfileActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+<activity android:name=".AccountSettingsActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+    </application>
+
+</manifest>
