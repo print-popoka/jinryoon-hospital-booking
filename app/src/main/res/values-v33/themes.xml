@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 한국어 본문이 어절 중간("않습/니다")에서 끊기지 않게 한다. 두 플레이버 공통 표시 개선.
+         phrase 규칙은 문자 로캘이 한국어일 때만 동작하므로, 기기 로캘(en-US)은 그대로 두고 본문에만 ko-KR 을 지정한다 -->
+    <style name="HospitalBodyText" parent="Widget.AppCompat.TextView">
+        <item name="android:lineBreakWordStyle">phrase</item>
+        <item name="android:textLocale">ko-KR</item>
+    </style>
+</resources>
