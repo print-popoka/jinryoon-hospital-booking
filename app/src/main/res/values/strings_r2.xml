@@ -1,0 +1,21 @@
+<resources>
+    <string name="r2_brand">진료온</string>
+    <string-array name="r2_booking_steps">
+        <item>진료 내용</item>
+        <item>일정</item>
+        <item>환자·증상</item>
+        <item>확인</item>
+    </string-array>
+    <string name="r2_booking_step_cd">예약 %1$d단계 중 %2$d단계, %3$s</string>
+    <string name="r2_home_hello">가까운 병원, 편안한 진료</string>
+    <string name="r2_home_headline">오늘의 진료를\n가까운 곳에서</string>
+    <string name="r2_home_caption">병원을 살펴보고 내 일정에 맞게 예약하세요.</string>
+    <string name="r2_home_section">어떤 진료가 필요하세요?</string>
+    <string name="r2_home_section_hint">진료과를 선택하면 가까운 병원을 만날 수 있어요.</string>
+    <string name="r2_reservation_title">예약한 진료가 있나요?</string>
+    <string name="r2_reservation_hint">예약 확인부터 일정 변경, 취소까지</string>
+    <string name="r2_fiction">가상의 병원 예약 서비스 · 실제 접수되지 않습니다</string>
+    <string name="r2_home_scroll">홈 내용. 위아래로 스크롤</string>
+    <string name="r2_hospital_icon">병원</string>
+    <string name="r2_brand_badge">가상 서비스</string>
+</resources>

@@ -1,0 +1,67 @@
+<resources>
+    <!-- 밝은 테마로 고정한다. 하네스 스크린샷이 기기 다크모드 설정에 따라 달라지지 않게 하기 위함 -->
+    <style name="Base.Theme.HospitalBooking" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_soft</item>
+        <item name="colorOnPrimaryContainer">@color/on_surface</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textViewStyle">@style/HospitalBodyText</item>
+    </style>
+
+    <!-- 본문 TextView. API 33 이상에서는 values-v33 에서 한국어를 어절 단위로 줄바꿈한다 -->
+    <style name="HospitalBodyText" parent="Widget.AppCompat.TextView" />
+
+    <style name="Theme.HospitalBooking" parent="Base.Theme.HospitalBooking" />
+
+    <style name="AppButton" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:textSize">@dimen/text_large</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">@dimen/corner</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+    </style>
+
+    <style name="AppButton.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:textSize">@dimen/text_large</item>
+        <item name="cornerRadius">@dimen/corner</item>
+        <item name="strokeColor">@color/primary</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="AppButton.Danger" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:textSize">@dimen/text_large</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">@dimen/corner</item>
+        <item name="backgroundTint">@color/error</item>
+    </style>
+
+    <style name="Label">
+        <item name="android:textSize">@dimen/text_small</item>
+        <item name="android:textColor">@color/on_surface_muted</item>
+        <item name="android:layout_marginTop">@dimen/gap</item>
+    </style>
+
+    <style name="Value">
+        <item name="android:textSize">@dimen/text_large</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <!-- 오류 안내는 토스트가 아니라 화면에 남는 텍스트다. 라이브 리전이라 나타날 때 TalkBack이 읽는다 -->
+    <style name="ErrorText">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/error</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:accessibilityLiveRegion">assertive</item>
+    </style>
+</resources>

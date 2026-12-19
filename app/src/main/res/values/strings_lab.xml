@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 연구 밖 lab 패널 전용 문구 (인계 v3 7절). 과업 화면 S1~S8 의 문구는 strings.xml 에 그대로 있다 -->
+<resources>
+    <string name="lab_title">연구자 패널</string>
+    <string name="lab_mode_fmt">모드 %1$s · 단계 %2$s · 실행 %3$s</string>
+    <string name="lab_config_fmt">지금 앱 설정 지문 %1$s</string>
+    <string name="lab_tab_setup">시연 설정</string>
+    <string name="lab_tab_review">종료 후 리뷰</string>
+    <string name="lab_flags_heading">결함 아홉 (켜면 그 결함이 앱에 나타난다)</string>
+    <string name="lab_preset_all_off">0/9 (결함 없음)</string>
+    <string name="lab_preset_all_on">9/9 (결함 전부)</string>
+    <string name="lab_presets_heading">저장한 조합</string>
+    <string name="lab_preset_name_hint">조합 이름</string>
+    <string name="lab_preset_save">지금 조합 저장</string>
+    <string name="lab_apply">적용하고 홈에서 새로 시작</string>
+    <string name="lab_close">닫기</string>
+    <string name="lab_apply_failed">적용하지 못했다: %1$s</string>
+    <string name="lab_d1">D1 예약 불가 날짜 레이블 동일 (S3)</string>
+    <string name="lab_d2">D2 뒤로 가면 날짜 초기화 (S4→S3)</string>
+    <string name="lab_d3">D3 확정 버튼 비활성, 이유 없음 (S5)</string>
+    <string name="lab_d4">D4 앱 뒤로와 기기 뒤로 도착지 다름</string>
+    <string name="lab_d5">D5 취소 어포던스 위치 불일치 (S7·S8)</string>
+    <string name="lab_d6">D6 확정 버튼 레이블이 "다음" (S6)</string>
+    <string name="lab_d7">D7 오류 안내가 토스트로만 (S4·S5)</string>
+    <string name="lab_d8">D8 시간 표기 모호 (S4)</string>
+    <string name="lab_d9">D9 시간 슬롯 레이블 전부 동일 (S4)</string>
+    <!-- 종료 후 리뷰 (근거 타임라인, 인계 v3 5절) -->
+    <string name="lab_review_empty">끝난 실행 기록이 없다. PC 실행이 끝나면 리뷰 자료가 여기에 온다.</string>
+    <string name="lab_review_load_failed">리뷰 자료를 열 수 없다: %1$s</string>
+    <string name="lab_review_mode_fmt">%1$s · 실행 %2$s · 과업 %3$s · 결과 %4$s</string>
+    <string name="lab_review_completion_fmt">" (완료 스텝 %1$d)"</string>
+    <string name="lab_review_config_fmt">설정 지문 %1$s · 군 %2$s</string>
+    <string name="lab_review_answer_fmt">정답표 (이 실행의 실제 결함 설정): 켜짐 %1$s (%2$d/9)</string>
+    <string name="lab_review_answer_none">정답표 (이 실행의 실제 결함 설정): 켜진 결함 없음 (0/9)</string>
+    <string name="lab_review_signals_heading">막힘 신호 (앱이 받은 주과업 프레임으로 계산)</string>
+    <string name="lab_review_signal_note">신호는 막힘 흔적이다. 결함 개수나 재현율이 아니다. 공식 판정에 쓰지 않는다.</string>
+    <string name="lab_review_timeline_heading">화면 경로 (● 주과업 · ○ 완료 뒤 관찰 · 빨간 고리 근거 스텝)</string>
+    <string name="lab_review_evidence_heading">스텝별 화면과 행동</string>
+    <string name="lab_timeline_desc_fmt">경로: 주과업 %1$d스텝 · 완료 뒤 %2$d스텝 · 근거 %3$d스텝</string>
+    <string name="lab_evidence_row_fmt">%1$d · %2$s · %3$s</string>
+    <string name="lab_evidence_post_prefix">"완료 뒤 "</string>
+    <string name="lab_evidence_marks_fmt">근거: %1$s</string>
+    <string-array name="lab_screen_names">
+        <item>S1 홈</item>
+        <item>S2 병원 목록</item>
+        <item>S3 날짜</item>
+        <item>S4 시간</item>
+        <item>S5 방문 사유</item>
+        <item>S6 예약 확인</item>
+        <item>S7 내 예약</item>
+        <item>S8 예약 상세</item>
+        <item>N1 병원 안내</item>
+        <item>N2 의료진</item>
+        <item>N3 진료 항목</item>
+        <item>N4 환자</item>
+        <item>N5 예약 완료</item>
+        <item>N6 검색</item>
+        <item>N7 지난 진료</item>
+        <item>N8 마이</item>
+        <item>A1 로그인</item>
+        <item>A2 약관</item>
+        <item>A3 가입</item>
+        <item>A4 연락처</item>
+        <item>A5 가입 완료</item>
+        <item>A6 비밀번호</item>
+        <item>A7 내 정보</item>
+        <item>A8 설정</item>
+        <item>앱 밖</item>
+    </string-array>
+</resources>
