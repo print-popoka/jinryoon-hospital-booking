@@ -1,0 +1,3414 @@
+{
+ "cases": [
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_patient_breaks_s5_dwell",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_patient_breaks_s5_dwell",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_patient_breaks_s5_dwell",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T1"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_patient_breaks_s5_dwell",
+     "schema": "shadow_frame_v1",
+     "screen": "PatientSelectActivity",
+     "selected": [],
+     "seq": 4,
+     "source": null,
+     "step": 4,
+     "task": "T1"
+    },
+    {
+     "action": 2,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_patient_breaks_s5_dwell",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 5,
+     "source": "app",
+     "step": 5,
+     "task": "T1"
+    }
+   ],
+   "name": "r2_patient_breaks_s5_dwell",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_receipt_breaks_cancel_roundtrip",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T3"
+    },
+    {
+     "action": 0,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "detail_cancel"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_receipt_breaks_cancel_roundtrip",
+     "schema": "shadow_frame_v1",
+     "screen": "ReservationDetailActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T3"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_receipt_breaks_cancel_roundtrip",
+     "schema": "shadow_frame_v1",
+     "screen": "BookingCompleteActivity",
+     "selected": [],
+     "seq": 3,
+     "source": null,
+     "step": 3,
+     "task": "T3"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_receipt_breaks_cancel_roundtrip",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 4,
+     "source": "app",
+     "step": 4,
+     "task": "T3"
+    }
+   ],
+   "name": "r2_receipt_breaks_cancel_roundtrip",
+   "task": "T3"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_grouped_slots_keep_selected_identity",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [
+      "time_cell=11:30"
+     ],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T2"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_grouped_slots_keep_selected_identity",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [
+      "time_cell=12:00"
+     ],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T2"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_grouped_slots_keep_selected_identity",
+     "schema": "shadow_frame_v1",
+     "screen": "ConfirmActivity",
+     "selected": [],
+     "seq": 3,
+     "source": null,
+     "step": 3,
+     "task": "T2"
+    }
+   ],
+   "name": "r2_grouped_slots_keep_selected_identity",
+   "task": "T2"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_added_screens_are_not_s5_dwell",
+     "schema": "shadow_frame_v1",
+     "screen": "HospitalDetailActivity",
+     "selected": [],
+     "seq": 1,
+     "source": null,
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_added_screens_are_not_s5_dwell",
+     "schema": "shadow_frame_v1",
+     "screen": "HospitalDetailActivity",
+     "selected": [],
+     "seq": 2,
+     "source": null,
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_added_screens_are_not_s5_dwell",
+     "schema": "shadow_frame_v1",
+     "screen": "HospitalDetailActivity",
+     "selected": [],
+     "seq": 3,
+     "source": null,
+     "step": 3,
+     "task": "T1"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_added_screens_are_not_s5_dwell",
+     "schema": "shadow_frame_v1",
+     "screen": "HospitalDetailActivity",
+     "selected": [],
+     "seq": 4,
+     "source": null,
+     "step": 4,
+     "task": "T1"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_added_screens_are_not_s5_dwell",
+     "schema": "shadow_frame_v1",
+     "screen": "HospitalDetailActivity",
+     "selected": [],
+     "seq": 5,
+     "source": null,
+     "step": 5,
+     "task": "T1"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_added_screens_are_not_s5_dwell",
+     "schema": "shadow_frame_v1",
+     "screen": "VisitItemActivity",
+     "selected": [],
+     "seq": 6,
+     "source": null,
+     "step": 6,
+     "task": "T1"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-r2_added_screens_are_not_s5_dwell",
+     "schema": "shadow_frame_v1",
+     "screen": "PatientSelectActivity",
+     "selected": [],
+     "seq": 7,
+     "source": null,
+     "step": 7,
+     "task": "T1"
+    }
+   ],
+   "name": "r2_added_screens_are_not_s5_dwell",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": true,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": true,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 2,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": false,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_disabled_next_once",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": false,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_disabled_next_once",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    }
+   ],
+   "name": "s5_disabled_next_once",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_three_steps",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_three_steps",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_three_steps",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T1"
+    }
+   ],
+   "name": "s5_three_steps",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": true,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_four_steps",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_four_steps",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_four_steps",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_four_steps",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 4,
+     "source": "app",
+     "step": 4,
+     "task": "T1"
+    }
+   ],
+   "name": "s5_four_steps",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": true,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": true,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_five_steps",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_five_steps",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_five_steps",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_five_steps",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 4,
+     "source": "app",
+     "step": 4,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_five_steps",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 5,
+     "source": "app",
+     "step": 5,
+     "task": "T1"
+    }
+   ],
+   "name": "s5_five_steps",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 2,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_enabled_next",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_enabled_next",
+     "schema": "shadow_frame_v1",
+     "screen": "ConfirmActivity",
+     "selected": [],
+     "seq": 2,
+     "source": null,
+     "step": 2,
+     "task": "T1"
+    }
+   ],
+   "name": "s5_enabled_next",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_broken_by_other_screen",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_broken_by_other_screen",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_broken_by_other_screen",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_broken_by_other_screen",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 4,
+     "source": "app",
+     "step": 4,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_broken_by_other_screen",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 5,
+     "source": "app",
+     "step": 5,
+     "task": "T1"
+    }
+   ],
+   "name": "s5_broken_by_other_screen",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": true,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_unparsed_step_counts",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": null,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_unparsed_step_counts",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 2,
+     "source": null,
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_unparsed_step_counts",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T1"
+    },
+    {
+     "action": 2,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_unparsed_step_counts",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 4,
+     "source": "app",
+     "step": 4,
+     "task": "T1"
+    }
+   ],
+   "name": "s5_unparsed_step_counts",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": true,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": true,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_normal_input_four_steps_base",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_normal_input_four_steps_base",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [
+      "symptom_pain=통증"
+     ],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_normal_input_four_steps_base",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T1"
+    },
+    {
+     "action": 2,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_normal_input_four_steps_base",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [
+      "symptom_pain=통증"
+     ],
+     "seq": 4,
+     "source": "app",
+     "step": 4,
+     "task": "T1"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_normal_input_four_steps_base",
+     "schema": "shadow_frame_v1",
+     "screen": "ConfirmActivity",
+     "selected": [],
+     "seq": 5,
+     "source": null,
+     "step": 5,
+     "task": "T1"
+    }
+   ],
+   "name": "s5_normal_input_four_steps_base",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_in_t2_not_applicable",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T2"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_in_t2_not_applicable",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T2"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_in_t2_not_applicable",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T2"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_in_t2_not_applicable",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 4,
+     "source": "app",
+     "step": 4,
+     "task": "T2"
+    }
+   ],
+   "name": "s5_in_t2_not_applicable",
+   "task": "T2"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_aba_once",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T3"
+    },
+    {
+     "action": 0,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "detail_cancel"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_aba_once",
+     "schema": "shadow_frame_v1",
+     "screen": "ReservationDetailActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T3"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_aba_once",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T3"
+    }
+   ],
+   "name": "s7s8_aba_once",
+   "task": "T3"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": true
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_abab_overlapping_twice",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T3"
+    },
+    {
+     "action": 0,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "detail_cancel"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_abab_overlapping_twice",
+     "schema": "shadow_frame_v1",
+     "screen": "ReservationDetailActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T3"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_abab_overlapping_twice",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T3"
+    },
+    {
+     "action": 0,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "detail_cancel"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_abab_overlapping_twice",
+     "schema": "shadow_frame_v1",
+     "screen": "ReservationDetailActivity",
+     "selected": [],
+     "seq": 4,
+     "source": "app",
+     "step": 4,
+     "task": "T3"
+    }
+   ],
+   "name": "s7s8_abab_overlapping_twice",
+   "task": "T3"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_duplicates_collapse",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T3"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_duplicates_collapse",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T3"
+    },
+    {
+     "action": 0,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "detail_cancel"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_duplicates_collapse",
+     "schema": "shadow_frame_v1",
+     "screen": "ReservationDetailActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T3"
+    },
+    {
+     "action": 0,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "detail_cancel"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_duplicates_collapse",
+     "schema": "shadow_frame_v1",
+     "screen": "ReservationDetailActivity",
+     "selected": [],
+     "seq": 4,
+     "source": "app",
+     "step": 4,
+     "task": "T3"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_duplicates_collapse",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 5,
+     "source": "app",
+     "step": 5,
+     "task": "T3"
+    }
+   ],
+   "name": "s7s8_duplicates_collapse",
+   "task": "T3"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_other_screen_between",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T3"
+    },
+    {
+     "action": 0,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "detail_cancel"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_other_screen_between",
+     "schema": "shadow_frame_v1",
+     "screen": "ReservationDetailActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T3"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_other_screen_between",
+     "schema": "shadow_frame_v1",
+     "screen": "HomeActivity",
+     "selected": [],
+     "seq": 3,
+     "source": null,
+     "step": 3,
+     "task": "T3"
+    },
+    {
+     "action": 0,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "detail_cancel"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_other_screen_between",
+     "schema": "shadow_frame_v1",
+     "screen": "ReservationDetailActivity",
+     "selected": [],
+     "seq": 4,
+     "source": "app",
+     "step": 4,
+     "task": "T3"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_other_screen_between",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 5,
+     "source": "app",
+     "step": 5,
+     "task": "T3"
+    }
+   ],
+   "name": "s7s8_other_screen_between",
+   "task": "T3"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_in_t1_not_applicable",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 0,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "detail_cancel"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_in_t1_not_applicable",
+     "schema": "shadow_frame_v1",
+     "screen": "ReservationDetailActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "reservation_item"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_in_t1_not_applicable",
+     "schema": "shadow_frame_v1",
+     "screen": "MyReservationsActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T1"
+    },
+    {
+     "action": 0,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "detail_cancel"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s7s8_in_t1_not_applicable",
+     "schema": "shadow_frame_v1",
+     "screen": "ReservationDetailActivity",
+     "selected": [],
+     "seq": 4,
+     "source": "app",
+     "step": 4,
+     "task": "T1"
+    }
+   ],
+   "name": "s7s8_in_t1_not_applicable",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_no_response_once",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_no_response_once",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    }
+   ],
+   "name": "s4_no_response_once",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_no_response_twice",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_no_response_twice",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_no_response_twice",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T1"
+    }
+   ],
+   "name": "s4_no_response_twice",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_last_action_without_next_frame",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_last_action_without_next_frame",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    }
+   ],
+   "name": "s4_last_action_without_next_frame",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_same_id_selection_changes",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T2"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_same_id_selection_changes",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [
+      "time_cell=09:00"
+     ],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T2"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_same_id_selection_changes",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [
+      "time_cell=09:30"
+     ],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T2"
+    }
+   ],
+   "name": "s4_same_id_selection_changes",
+   "task": "T2"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_id_changes",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 0,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_id_changes",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_id_changes",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T1"
+    },
+    {
+     "action": null,
+     "candidates": [],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_id_changes",
+     "schema": "shadow_frame_v1",
+     "screen": "DateSelectActivity",
+     "selected": [],
+     "seq": 4,
+     "source": null,
+     "step": 4,
+     "task": "T1"
+    }
+   ],
+   "name": "s4_id_changes",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_screen_changes",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_screen_changes",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_screen_changes",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T1"
+    },
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_screen_changes",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 4,
+     "source": "app",
+     "step": 4,
+     "task": "T1"
+    }
+   ],
+   "name": "s4_screen_changes",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 2,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_duplicate_time_cell_ids_disabled_slots",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [
+      "time_cell=10:00"
+     ],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T2"
+    },
+    {
+     "action": 2,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_duplicate_time_cell_ids_disabled_slots",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [
+      "time_cell=10:00"
+     ],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T2"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s4_duplicate_time_cell_ids_disabled_slots",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [
+      "time_cell=10:00"
+     ],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T2"
+    }
+   ],
+   "name": "s4_duplicate_time_cell_ids_disabled_slots",
+   "task": "T2"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": false,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    },
+    {
+     "S4/S5 반복 무반응 신호": true,
+     "S5 진행 막힘 신호": false,
+     "S7/S8 왕복 신호": null
+    }
+   ],
+   "frames": [
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_no_response_twice_on_input",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [
+      "symptom_pain=통증"
+     ],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T1"
+    },
+    {
+     "action": 1,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_no_response_twice_on_input",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [
+      "symptom_pain=통증"
+     ],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T1"
+    },
+    {
+     "action": 0,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_pain"
+      },
+      {
+       "enabled": true,
+       "id": "symptom_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-s5_no_response_twice_on_input",
+     "schema": "shadow_frame_v1",
+     "screen": "SymptomInputActivity",
+     "selected": [
+      "symptom_pain=통증"
+     ],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T1"
+    }
+   ],
+   "name": "s5_no_response_twice_on_input",
+   "task": "T1"
+  },
+  {
+   "expected_prefix": [
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    },
+    {
+     "S4/S5 반복 무반응 신호": null,
+     "S5 진행 막힘 신호": null,
+     "S7/S8 왕복 신호": false
+    }
+   ],
+   "frames": [
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-t3_s4_not_applicable_for_d7",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 1,
+     "source": "app",
+     "step": 1,
+     "task": "T3"
+    },
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-t3_s4_not_applicable_for_d7",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 2,
+     "source": "app",
+     "step": 2,
+     "task": "T3"
+    },
+    {
+     "action": 3,
+     "candidates": [
+      {
+       "enabled": true,
+       "id": "header_back"
+      },
+      {
+       "enabled": true,
+       "id": "time_cell"
+      },
+      {
+       "enabled": false,
+       "id": "time_cell"
+      },
+      {
+       "enabled": true,
+       "id": "time_next"
+      }
+     ],
+     "modal": false,
+     "phase": "main",
+     "policy_done": false,
+     "run_id": "parity-t3_s4_not_applicable_for_d7",
+     "schema": "shadow_frame_v1",
+     "screen": "TimeSelectActivity",
+     "selected": [],
+     "seq": 3,
+     "source": "app",
+     "step": 3,
+     "task": "T3"
+    }
+   ],
+   "name": "t3_s4_not_applicable_for_d7",
+   "task": "T3"
+  }
+ ],
+ "rules": {
+  "d3": "detection.d3",
+  "d5": "detection.d5",
+  "d7": "detection.d7"
+ },
+ "schema": "shadow_parity_v1",
+ "signals": [
+  "S5 진행 막힘 신호",
+  "S7/S8 왕복 신호",
+  "S4/S5 반복 무반응 신호"
+ ]
+}
