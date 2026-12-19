@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/hospital_item"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    android:background="@drawable/bg_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:minHeight="@dimen/touch_target"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView android:id="@+id/hospital_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:paddingStart="10dp" android:paddingEnd="10dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:background="@drawable/bg_r2_pill" android:textColor="@color/r2_green" android:textSize="12sp" android:importantForAccessibility="no"/>
+    <TextView android:id="@+id/hospital_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="no" android:textColor="@color/on_surface" android:textSize="@dimen/text_large" android:textStyle="bold" />
+    <TextView android:id="@+id/hospital_doctor" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="no" android:textColor="@color/on_surface" android:textSize="@dimen/text_body" />
+
+    <LinearLayout
+        android:id="@+id/hospital_meta_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal">
+
+        <TextView android:id="@+id/hospital_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16dp" android:importantForAccessibility="no" android:textColor="@color/on_surface_muted" android:textSize="@dimen/text_body" />
+        <TextView android:id="@+id/hospital_earliest" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" android:textColor="@color/primary" android:textSize="@dimen/text_body" android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

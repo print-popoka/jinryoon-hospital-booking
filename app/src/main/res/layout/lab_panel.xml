@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 연구자 패널 (시연 설정·종료 후 리뷰). 연구 모드에서는 이 레이아웃을 부풀리지 않는다 (인계 v3 1절 7) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lab_panel_root" android:contentDescription="@string/lab_title"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <TextView
+            android:id="@+id/lab_title_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/lab_title"
+            android:textColor="@color/on_surface"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/lab_mode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/on_surface"
+            android:textSize="@dimen/text_body" />
+
+        <TextView
+            android:id="@+id/lab_config"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/on_surface_muted"
+            android:textSize="@dimen/text_body" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/gap"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/lab_tab_setup" android:contentDescription="@string/lab_tab_setup"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/lab_tab_setup" />
+
+            <Button
+                android:id="@+id/lab_tab_review" android:contentDescription="@string/lab_tab_review"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/lab_tab_review" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lab_setup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap"
+                android:text="@string/lab_flags_heading"
+                android:textColor="@color/on_surface"
+                android:textStyle="bold" />
+
+            <CheckBox android:id="@+id/lab_flag_1" android:contentDescription="@string/lab_d1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/lab_d1" />
+            <CheckBox android:id="@+id/lab_flag_2" android:contentDescription="@string/lab_d2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/lab_d2" />
+            <CheckBox android:id="@+id/lab_flag_3" android:contentDescription="@string/lab_d3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/lab_d3" />
+            <CheckBox android:id="@+id/lab_flag_4" android:contentDescription="@string/lab_d4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/lab_d4" />
+            <CheckBox android:id="@+id/lab_flag_5" android:contentDescription="@string/lab_d5" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/lab_d5" />
+            <CheckBox android:id="@+id/lab_flag_6" android:contentDescription="@string/lab_d6" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/lab_d6" />
+            <CheckBox android:id="@+id/lab_flag_7" android:contentDescription="@string/lab_d7" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/lab_d7" />
+            <CheckBox android:id="@+id/lab_flag_8" android:contentDescription="@string/lab_d8" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/lab_d8" />
+            <CheckBox android:id="@+id/lab_flag_9" android:contentDescription="@string/lab_d9" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/lab_d9" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/lab_preset_all_off" android:contentDescription="@string/lab_preset_all_off"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/lab_preset_all_off" />
+
+                <Button
+                    android:id="@+id/lab_preset_all_on" android:contentDescription="@string/lab_preset_all_on"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/lab_preset_all_on" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap"
+                android:text="@string/lab_presets_heading"
+                android:textColor="@color/on_surface"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/lab_presets"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/lab_preset_name" android:contentDescription="@string/lab_preset_name_hint"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="@string/lab_preset_name_hint"
+                    android:importantForAutofill="no"
+                    android:inputType="text" />
+
+                <Button
+                    android:id="@+id/lab_preset_save" android:contentDescription="@string/lab_preset_save"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/lab_preset_save" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/lab_apply" android:contentDescription="@string/lab_apply"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap"
+                android:text="@string/lab_apply" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lab_review"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/lab_close" android:contentDescription="@string/lab_close"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/gap"
+            android:text="@string/lab_close" />
+    </LinearLayout>
+</ScrollView>

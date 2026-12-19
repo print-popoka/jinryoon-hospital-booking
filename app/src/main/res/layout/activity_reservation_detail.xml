@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/detail_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/screen_padding"
+    android:paddingEnd="@dimen/screen_padding"
+    tools:context=".ReservationDetailActivity">
+
+    <include layout="@layout/include_header" />
+
+    <ScrollView
+        android:id="@+id/detail_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:contentDescription="@string/cd_detail_scroll">
+
+        <LinearLayout
+            android:id="@+id/detail_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView android:id="@+id/detail_label_status" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0dp" android:text="@string/label_status" />
+            <TextView android:id="@+id/detail_status" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/primary" android:textStyle="bold" />
+            <TextView android:id="@+id/detail_label_datetime" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_datetime" />
+            <TextView android:id="@+id/detail_datetime" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="bold" />
+            <TextView android:id="@+id/detail_label_department" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_department" />
+            <TextView android:id="@+id/detail_department" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/detail_label_hospital" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_hospital" />
+            <TextView android:id="@+id/detail_hospital" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/detail_label_doctor" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_doctor" />
+            <TextView android:id="@+id/detail_doctor" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/detail_label_visit_type" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_visit_type" />
+            <TextView android:id="@+id/detail_visit_type" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/detail_label_symptoms" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_symptoms" />
+            <TextView android:id="@+id/detail_symptoms" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/detail_label_note" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_note" />
+            <TextView android:id="@+id/detail_note" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <!-- D5 켜짐: 안내 블록으로 내용이 길어지고 변경·취소가 스크롤 맨 아래로 내려간다. Base 에서는 셋 다 gone -->
+            <TextView android:id="@+id/detail_notice_title" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/gap" android:text="@string/detail_notice_title" android:visibility="gone" />
+            <TextView android:id="@+id/detail_notice_body" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="480dp" android:text="@string/detail_notice_body" android:visibility="gone" />
+            <LinearLayout
+                android:id="@+id/detail_actions_scrolled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <Button android:id="@+id/detail_change_scrolled" style="@style/AppButton.Outlined" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginEnd="6dp" android:layout_weight="1" android:contentDescription="@string/cd_detail_change" android:text="@string/detail_change" />
+                <Button android:id="@+id/detail_cancel_scrolled" style="@style/AppButton.Danger" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:contentDescription="@string/cd_detail_cancel" android:text="@string/detail_cancel" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/detail_disabled_reason"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/gap"
+        android:textColor="@color/on_surface_muted"
+        android:textSize="@dimen/text_body"
+        android:visibility="gone" />
+
+    <!-- 스크롤 밖 고정 영역: Base에서는 취소 버튼이 항상 화면에 보인다 (명세 4.2 S8) -->
+    <LinearLayout
+        android:id="@+id/detail_actions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/gap"
+        android:layout_marginBottom="@dimen/gap"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/detail_change" style="@style/AppButton.Outlined" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginEnd="6dp" android:layout_weight="1" android:contentDescription="@string/cd_detail_change" android:text="@string/detail_change" />
+        <Button android:id="@+id/detail_cancel" style="@style/AppButton.Danger" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:contentDescription="@string/cd_detail_cancel" android:text="@string/detail_cancel" />
+    </LinearLayout>
+</LinearLayout>

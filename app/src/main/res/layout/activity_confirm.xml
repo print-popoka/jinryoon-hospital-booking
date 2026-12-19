@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/confirm_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/screen_padding"
+    android:paddingEnd="@dimen/screen_padding"
+    tools:context=".ConfirmActivity">
+
+    <include layout="@layout/include_header" />
+
+    <ScrollView
+        android:id="@+id/confirm_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:contentDescription="@string/cd_scroll">
+
+        <LinearLayout
+            android:id="@+id/confirm_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+<TextView android:id="@+id/confirm_step" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="예약 정보" android:textSize="13sp" android:textColor="@color/primary" android:paddingBottom="12dp" />
+            <TextView android:id="@+id/label_department" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0dp" android:text="@string/label_department" />
+            <TextView android:id="@+id/confirm_department" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/label_hospital" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_hospital" />
+            <TextView android:id="@+id/confirm_hospital" android:textSize="24sp" android:textStyle="bold" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/label_doctor" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_doctor" />
+            <TextView android:id="@+id/confirm_doctor" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/label_datetime" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_datetime" />
+            <TextView android:id="@+id/confirm_datetime" android:background="@drawable/bg_r2_soft" android:padding="16dp" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="bold" />
+            <TextView android:id="@+id/label_visit_type" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_visit_type" />
+            <TextView android:id="@+id/confirm_visit_type" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/label_symptoms" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_symptoms" />
+            <TextView android:id="@+id/confirm_symptoms" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:id="@+id/label_note" style="@style/Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_note" />
+            <TextView android:id="@+id/confirm_note" style="@style/Value" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/confirm_notice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/gap"
+        android:text="@string/confirm_notice"
+        android:textColor="@color/on_surface_muted"
+        android:textSize="@dimen/text_small" />
+
+    <TextView
+        android:id="@+id/confirm_error"
+        style="@style/ErrorText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/confirm_error_slot_taken" />
+
+    <Button
+        android:id="@+id/confirm_submit"
+        style="@style/AppButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/gap"
+        android:layout_marginBottom="@dimen/gap"
+        android:contentDescription="@string/cd_confirm_submit"
+        android:text="@string/confirm_submit" />
+</LinearLayout>

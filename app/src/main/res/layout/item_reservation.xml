@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/reservation_item"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/gap"
+    android:background="@drawable/bg_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:minHeight="@dimen/touch_target"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView android:id="@+id/reservation_datetime" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:importantForAccessibility="no" android:textColor="@color/on_surface" android:textSize="@dimen/text_large" android:textStyle="bold" />
+        <!-- D5 켜짐: 카드 우측 상단 더보기. 그 안에 취소가 숨는다. Base 에서는 gone -->
+        <Button android:id="@+id/reservation_more" android:layout_width="@dimen/touch_target" android:layout_height="@dimen/touch_target" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/reservation_more" android:text="@string/reservation_more" android:textColor="@color/on_surface" android:textSize="@dimen/text_large" android:visibility="gone" />
+    </LinearLayout>
+    <TextView android:id="@+id/reservation_hospital" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="no" android:textColor="@color/on_surface" android:textSize="@dimen/text_body" />
+    <TextView android:id="@+id/reservation_status" android:background="@drawable/bg_r2_pill" android:padding="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:importantForAccessibility="no" android:textColor="@color/primary" android:textSize="@dimen/text_body" android:textStyle="bold" />
+
+    <!-- S8 하단 버튼과 같은 순서·같은 상대 위치(내용 아래). 예정된 예약에만 보인다. contentDescription은 뷰 홀더가 위치를 넣어 덮어쓴다 -->
+    <LinearLayout
+        android:id="@+id/reservation_actions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/gap"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/reservation_change" style="@style/AppButton.Outlined" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginEnd="6dp" android:layout_weight="1" android:minHeight="48dp" android:contentDescription="@string/cd_detail_change" android:text="@string/detail_change" />
+        <Button android:id="@+id/reservation_cancel" style="@style/AppButton.Danger" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:layout_weight="1" android:minHeight="48dp" android:contentDescription="@string/cd_detail_cancel" android:text="@string/detail_cancel" />
+    </LinearLayout>
+
+    <!-- D5 켜짐: 더보기를 누르면 펼쳐지는 메뉴. 접힌 채로 시작한다 -->
+    <LinearLayout
+        android:id="@+id/reservation_menu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <Button android:id="@+id/reservation_menu_change" style="@style/AppButton.Outlined" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:contentDescription="@string/cd_detail_change" android:text="@string/detail_change" />
+        <Button android:id="@+id/reservation_menu_cancel" style="@style/AppButton.Outlined" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:minHeight="48dp" android:contentDescription="@string/cd_detail_cancel" android:text="@string/detail_cancel" />
+    </LinearLayout>
+</LinearLayout>

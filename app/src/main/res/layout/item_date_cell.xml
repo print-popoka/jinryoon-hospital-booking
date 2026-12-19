@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/date_cell"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:layout_margin="3dp"
+    android:background="@drawable/bg_cell"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center"
+    android:textColor="@drawable/cell_text_color"
+    android:textSize="@dimen/text_body"
+    android:textStyle="bold" />

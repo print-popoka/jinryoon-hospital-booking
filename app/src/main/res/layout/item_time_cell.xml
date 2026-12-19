@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/time_cell"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/touch_target"
+    android:layout_margin="4dp"
+    android:background="@drawable/bg_cell"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center"
+    android:textColor="@drawable/cell_text_color"
+    android:textSize="@dimen/text_large"
+    android:textStyle="bold" />
