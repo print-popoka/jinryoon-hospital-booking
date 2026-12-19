@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Hospital Harness</string>
+    <string name="service_description">연구용 하네스. 병원 예약 앱의 접근성 노드에서 행동 후보를 만들고 행동을 주입한다.</string>
+</resources>
